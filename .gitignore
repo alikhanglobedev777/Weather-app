@@ -23,3 +23,6 @@ dist-ssr
 *.sw?
 .env.*.local
 config.bat
+
+# Keep local API keys out of Git
+!.env.example
